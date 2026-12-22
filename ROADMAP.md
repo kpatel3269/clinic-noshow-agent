@@ -2,7 +2,7 @@
 
 Goal: a live, tested app by around 10 January 2027.
 
-- [ ] **0. Setup**: project folder, GitHub repo, data download script
+- [x] **0. Setup**: project folder, GitHub repo, data download script
 - [ ] **1. Explore the data**: who misses appointments, and why (a notebook with charts)
 - [ ] **2. Train the model**: predict each appointment's chance of being missed, and test it on appointments it has never seen
 - [ ] **3. Pretend clinic**: a small database of patients, tomorrow's schedule, free times and a waitlist
