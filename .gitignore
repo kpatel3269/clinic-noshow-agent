@@ -1,0 +1,19 @@
+# Secrets: API keys live in .env, which must never be uploaded
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data: downloaded by scripts/download_data.py, not stored on GitHub
+data/
+
+# Mac
+.DS_Store
+
+# Local notes for Claude Code (not part of the project)
+CLAUDE.md
