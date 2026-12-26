@@ -13,7 +13,7 @@ This project:
 
 ## Tech
 
-Python · pandas · scikit-learn · LangGraph · Groq · Qdrant · FastAPI · React
+Python · pandas · scikit-learn · PostgreSQL · SQLAlchemy · LangGraph · Groq · Qdrant · FastAPI · React
 
 ## Data
 
